@@ -1,164 +1,164 @@
 # Stock-Price-Management-Small-Cap
 
-Last updated: 2026-12-16 05:25:05 IST
+Last updated: 2026-12-16 20:27:36 IST
 
 ## LALPATHLAB_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>2044.0</td><td>1373</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>2044.5999755859375</td><td>2018</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>2039.800048828125</td><td>1533</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>2020.0</td><td>384</td></tr>
 </table>
 
 ## PIRAMALFIN_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>1815.5</td><td>300591</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>1813.300048828125</td><td>1070</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>1763.5999755859375</td><td>2074</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>1764.4000244140625</td><td>1126</td></tr>
 </table>
 
 ## NBCC_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>73.83999633789062</td><td>33100</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>73.81999969482422</td><td>44694</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>72.70999908447266</td><td>16957</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>72.6500015258789</td><td>71108</td></tr>
 </table>
 
 ## PNBHOUSING_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>1129.0</td><td>3745</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>1125.0999755859375</td><td>542</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>1129.0</td><td>5436</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>1125.699951171875</td><td>1969</td></tr>
 </table>
 
 ## NEULANDLAB_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>23435.0</td><td>156</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>23290.0</td><td>159</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>22850.0</td><td>46</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>22855.0</td><td>554</td></tr>
 </table>
 
 ## KAYNES_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>2634.800048828125</td><td>1752</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>2633.699951171875</td><td>2947</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>2608.0</td><td>1231</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>2606.89990234375</td><td>2370</td></tr>
 </table>
 
 ## SAILIFE_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>2068.0</td><td>2568</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>2068.60009765625</td><td>17605</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>2068.800048828125</td><td>1352</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>2066.0</td><td>12482</td></tr>
 </table>
 
 ## HSCL_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>589.0</td><td>4659</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>589.2000122070312</td><td>4214</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>572.8499755859375</td><td>0</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>572.1500244140625</td><td>23404</td></tr>
 </table>
 
 ## GLAND_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>3346.0</td><td>589</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>3353.300048828125</td><td>1459</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>3328.10009765625</td><td>1169</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>3322.39990234375</td><td>2482</td></tr>
 </table>
 
 ## NATCOPHARM_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>823.0</td><td>1668</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>822.0</td><td>2911</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>823.7000122070312</td><td>1380</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>822.2999877929688</td><td>769</td></tr>
 </table>
 
 ## CHOLAHLDNG_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>1444.0</td><td>575</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>1448.0</td><td>843</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>1401.4000244140625</td><td>415</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>1400.0</td><td>301</td></tr>
 </table>
 
 ## AFFLE_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>1500.800048828125</td><td>678</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>1518.9000244140625</td><td>6427</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>1455.0</td><td>390</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>1457.199951171875</td><td>566</td></tr>
 </table>
 
 ## POONAWALLA_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>524.0</td><td>10893</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>525.0</td><td>5131</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>520.0999755859375</td><td>4258</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>520.5</td><td>1885</td></tr>
 </table>
 
 ## ANGELONE_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>399.25</td><td>18815</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>399.29998779296875</td><td>10107</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>393.5</td><td>13808</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>392.95001220703125</td><td>9612</td></tr>
 </table>
 
 ## CROMPTON_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>210.60000610351562</td><td>29617</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>211.52000427246094</td><td>50504</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>204.3000030517578</td><td>40761</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>204.39999389648438</td><td>63254</td></tr>
 </table>
 
 ## ASTERDM_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>856.4000244140625</td><td>3168</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>856.6500244140625</td><td>8656</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>871.0</td><td>1543</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>870.4000244140625</td><td>12553</td></tr>
 </table>
 
 ## COHANCE_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>545.75</td><td>829942</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>545.0</td><td>3834</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>540.7999877929688</td><td>8971</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>540.75</td><td>1861</td></tr>
 </table>
 
 ## TATATECH_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>696.9500122070312</td><td>2269</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>696.7999877929688</td><td>6720</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>696.3499755859375</td><td>1382</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>696.0</td><td>1811</td></tr>
 </table>
 
 ## SONACOMS_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>998.0</td><td>4767</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>996.0999755859375</td><td>35006</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>981.5999755859375</td><td>4630</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>981.9000244140625</td><td>2539</td></tr>
 </table>
 
 ## AMBER_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-15 15:29:00</td><td>6775.0</td><td>992</td></tr>
-  <tr><td>2026-12-15 15:28:00</td><td>6772.5</td><td>308</td></tr>
+  <tr><td>2026-12-16 15:29:00</td><td>6703.0</td><td>650</td></tr>
+  <tr><td>2026-12-16 15:28:00</td><td>6695.0</td><td>259</td></tr>
 </table>
 
